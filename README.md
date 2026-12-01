@@ -22,6 +22,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/amina4444/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/amina4444/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/amina4444/leetcode/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/amina4444/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,6 +101,7 @@
 | [0242-valid-anagram](https://github.com/amina4444/leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/amina4444/leetcode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/amina4444/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/amina4444/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 | [0067-add-binary](https://github.com/amina4444/leetcode/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/amina4444/leetcode/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/amina4444/leetcode/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/amina4444/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Newton's Method
 |  |
 | ------- |
