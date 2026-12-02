@@ -70,6 +70,7 @@
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/amina4444/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/amina4444/leetcode/tree/master/0509-fibonacci-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amina4444/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/amina4444/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/amina4444/leetcode/tree/master/2469-convert-the-temperature) |
 ## Dynamic Programming
@@ -137,6 +138,7 @@
 | [0067-add-binary](https://github.com/amina4444/leetcode/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/amina4444/leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amina4444/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Simulation
 |  |
 | ------- |
