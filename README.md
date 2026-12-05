@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/amina4444/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/amina4444/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/amina4444/leetcode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/amina4444/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/amina4444/leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/amina4444/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0119-pascals-triangle-ii](https://github.com/amina4444/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -64,6 +65,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/amina4444/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/amina4444/leetcode/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/amina4444/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/amina4444/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/amina4444/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/amina4444/leetcode/tree/master/0070-climbing-stairs) |
