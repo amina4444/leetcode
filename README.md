@@ -33,6 +33,7 @@
 | [0169-majority-element](https://github.com/amina4444/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/amina4444/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
+| [0383-ransom-note](https://github.com/amina4444/leetcode/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/amina4444/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/amina4444/leetcode/tree/master/0771-jewels-and-stones) |
 ## Binary Search
@@ -106,6 +107,7 @@
 | [0125-valid-palindrome](https://github.com/amina4444/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/amina4444/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/amina4444/leetcode/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/amina4444/leetcode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/amina4444/leetcode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/amina4444/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/amina4444/leetcode/tree/master/0771-jewels-and-stones) |
@@ -183,6 +185,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/amina4444/leetcode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/amina4444/leetcode/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
