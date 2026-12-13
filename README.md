@@ -34,6 +34,7 @@
 | [0242-valid-anagram](https://github.com/amina4444/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/amina4444/leetcode/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/amina4444/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/amina4444/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/amina4444/leetcode/tree/master/0771-jewels-and-stones) |
 ## Binary Search
@@ -108,6 +109,7 @@
 | [0242-valid-anagram](https://github.com/amina4444/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/amina4444/leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/amina4444/leetcode/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/amina4444/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/amina4444/leetcode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/amina4444/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/amina4444/leetcode/tree/master/0771-jewels-and-stones) |
@@ -186,6 +188,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/amina4444/leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/amina4444/leetcode/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/amina4444/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -230,4 +233,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/amina4444/leetcode/tree/master/0258-add-digits) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/amina4444/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
