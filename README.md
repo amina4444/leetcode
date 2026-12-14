@@ -14,6 +14,7 @@
 | [0088-merge-sorted-array](https://github.com/amina4444/leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/amina4444/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0119-pascals-triangle-ii](https://github.com/amina4444/leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0136-single-number](https://github.com/amina4444/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/amina4444/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/amina4444/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
@@ -150,6 +151,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/amina4444/leetcode/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/amina4444/leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/amina4444/leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amina4444/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
