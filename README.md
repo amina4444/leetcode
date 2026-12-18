@@ -20,6 +20,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/amina4444/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
 | [0463-island-perimeter](https://github.com/amina4444/leetcode/tree/master/0463-island-perimeter) |
+| [0704-binary-search](https://github.com/amina4444/leetcode/tree/master/0704-binary-search) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/amina4444/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/amina4444/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/amina4444/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -45,6 +46,7 @@
 | [0035-search-insert-position](https://github.com/amina4444/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/amina4444/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/amina4444/leetcode/tree/master/0704-binary-search) |
 ## Tree
 |  |
 | ------- |
