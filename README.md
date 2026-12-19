@@ -84,6 +84,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amina4444/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/amina4444/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/amina4444/leetcode/tree/master/2469-convert-the-temperature) |
+| [2769-find-the-maximum-achievable-number](https://github.com/amina4444/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 ## Dynamic Programming
 |  |
 | ------- |
