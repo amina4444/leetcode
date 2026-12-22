@@ -27,6 +27,7 @@
 | [1672-richest-customer-wealth](https://github.com/amina4444/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/amina4444/leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/amina4444/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/amina4444/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/amina4444/leetcode/tree/master/2942-find-words-containing-character) |
 ## Hash Table
 |  |
