@@ -21,6 +21,7 @@
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
 | [0463-island-perimeter](https://github.com/amina4444/leetcode/tree/master/0463-island-perimeter) |
 | [0704-binary-search](https://github.com/amina4444/leetcode/tree/master/0704-binary-search) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/amina4444/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/amina4444/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/amina4444/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/amina4444/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -45,6 +46,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/amina4444/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/amina4444/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/amina4444/leetcode/tree/master/0771-jewels-and-stones) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/amina4444/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -201,6 +203,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/amina4444/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/amina4444/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/amina4444/leetcode/tree/master/0268-missing-number) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/amina4444/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/amina4444/leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Counting
 |  |
@@ -256,4 +259,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/amina4444/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/amina4444/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
