@@ -31,6 +31,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/amina4444/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1929-concatenation-of-array](https://github.com/amina4444/leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/amina4444/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amina4444/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/amina4444/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/amina4444/leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2942-find-words-containing-character](https://github.com/amina4444/leetcode/tree/master/2942-find-words-containing-character) |
@@ -93,6 +94,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amina4444/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/amina4444/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/amina4444/leetcode/tree/master/2469-convert-the-temperature) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amina4444/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2769-find-the-maximum-achievable-number](https://github.com/amina4444/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/amina4444/leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Dynamic Programming
