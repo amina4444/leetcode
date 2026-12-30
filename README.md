@@ -137,6 +137,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/amina4444/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/amina4444/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/amina4444/leetcode/tree/master/2942-find-words-containing-character) |
+| [3110-score-of-a-string](https://github.com/amina4444/leetcode/tree/master/3110-score-of-a-string) |
 ## Two Pointers
 |  |
 | ------- |
